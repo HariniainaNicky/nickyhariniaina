@@ -1,6 +1,6 @@
 export const site = {
     name: "Nicky Hariniaina",
-    role: "Backend & Systems Developer",
+    role: "Étudiant en informatique et apprenant en philosophie.",
 };
 
 export type Segment = { t: string; h?: boolean; href?: string };
@@ -85,29 +85,5 @@ export const projects: Project[] = [
         preview: "https://nopunc.vercel.app/",
         source: "https://github.com/NickyHariniaina/nopun",
         tags: ["c", "interpreter", "language"],
-    },
-];
-
-export const contacts = [
-    { label: "Phone", value: "+261 38 15 840 53", href: "tel:+261381584053" },
-    {
-        label: "E-mail",
-        value: "nickyharini1na@gmail.com",
-        href: "mailto:nickyharini1na@gmail.com",
-    },
-    {
-        label: "GitHub",
-        value: "github.com/NickyHariniaina",
-        href: "https://github.com/NickyHariniaina",
-    },
-    {
-        label: "LinkedIn",
-        value: "linkedin.com/in/ferrissushi",
-        href: "https://www.linkedin.com/in/ferrissushi",
-    },
-    {
-        label: "Location",
-        value: "Antananarivo, Madagascar",
-        href: "https://www.google.com/maps/search/Antananarivo,+Madagascar",
     },
 ];

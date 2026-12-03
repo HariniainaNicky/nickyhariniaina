@@ -10,7 +10,7 @@ export default function ThemeToggle() {
     root.setAttribute('data-theme', dark ? 'dark' : 'light')
     localStorage.setItem('theme', dark ? 'dark' : 'light')
     const meta = document.querySelector('meta[name="theme-color"]')
-    if (meta) meta.setAttribute('content', dark ? '#1a1a18' : '#f3f0ea')
+      if (meta) meta.setAttribute('content', dark ? '#08090a' : '#f2f1ff')
   }, [dark])
 
   return (

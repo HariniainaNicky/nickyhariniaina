@@ -19,10 +19,10 @@ export default function Topbar() {
 
   return (
     <div className="topbar">
-      <Link to="/" className="topbar__logo" aria-label="Home">
-        <span className="topbar__logo-code">&lt;/&gt;</span>
+      <Link to="/" className="topbar__logo" aria-label="Accueil">
+        <span className="topbar__logo-code">NH</span>
       </Link>
-      <nav className="topbar__nav" aria-label="Main" ref={navRef}>
+      <nav className="topbar__nav" aria-label="Navigation principale" ref={navRef}>
         <NavLink
           to="/"
           end
@@ -30,7 +30,7 @@ export default function Topbar() {
             isActive ? 'topbar__nav-link topbar__nav-link--active' : 'topbar__nav-link'
           }
         >
-          Home
+          Accueil
         </NavLink>
         <NavLink
           to="/projects"
@@ -38,7 +38,7 @@ export default function Topbar() {
             isActive ? 'topbar__nav-link topbar__nav-link--active' : 'topbar__nav-link'
           }
         >
-          Projects
+          Projets
         </NavLink>
         {knob && (
           <span
